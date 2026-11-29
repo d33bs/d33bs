@@ -6,6 +6,7 @@ cosmicqc
 cp-anywhere
 cytodataframe
 cytominer-database
+cytorecorder
 cytotable
 manubot-ai-editor
 napari-ome-arrow
