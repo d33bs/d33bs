@@ -8,6 +8,7 @@ cytodataframe
 cytominer-database
 cytorecorder
 cytotable
+dogscope
 manubot-ai-editor
 napari-ome-arrow
 nviz
